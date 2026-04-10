@@ -1,0 +1,312 @@
+.courses {
+  padding: 60px;
+}
+
+.courses__header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  text-align: left;
+  margin-bottom: 68px;
+}
+
+.courses__kicker {
+  font-family: "Outfit";
+  font-weight: 400; 
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #414141;
+}
+
+.courses__title {
+  margin: 0;
+  max-width: 528px;
+  font-family: "Nohemi";
+  font-size: 32px;
+  font-weight: 700; 
+  line-height: 120%;
+  color: #2b2b2b;
+}
+
+.text--green {
+  color: #1da077;
+}
+
+.courses__grid {
+  display: flex;
+  gap: 16px;
+  height: 461px;
+  align-items: stretch;
+}
+
+.course-card {
+  position: relative;
+  width: 592px;
+  height: 461px;
+  border-radius: 32px;
+  overflow: hidden;
+  cursor: pointer;
+  flex-shrink: 0;
+ transition:
+    width 0.5s cubic-bezier(0.4, 0, 0.2, 1),
+    background-color 0.2s ease,   
+    color 0.4s ease,
+    transform 0.3s ease;
+}
+
+.course-card.active {
+  width: 592px;
+}
+
+.course-card.collapsed {
+  width: 209px;
+}
+
+.card__expanded {
+  height: 100%;
+  padding: 40px 32px 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+  opacity: 0;
+  visibility: hidden;
+  transition: 
+  opacity 0.25s ease 0.35s,
+    visibility 0s linear 0.35s;
+}
+
+.course-card.active .card__expanded {
+  opacity: 1;
+  visibility: visible;
+  transition:
+    opacity 0.25s ease 0.35s,
+    visibility 0s linear 0.35s;
+}
+
+.card__top {
+  display: flex;
+  align-items: center;
+}
+
+.tech-icons {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin-top: 56px; 
+}
+
+.icon-item {
+  width: 75px;
+  height: 75px;
+  transition: transform 0.2s ease;
+}
+
+.icon-react {
+  width: 75px;
+  height: 75px;
+}
+
+.icon-social {
+  width: 75px;
+  height: 75px;
+  box-shadow: 0px 9.76px 29.27px -3.66px #1018281A;
+}
+
+.icon-vue {
+  width: 56px;
+  height: 75px;
+  box-shadow: 0px 9.76px 29.27px -3.66px #1018281A;
+}
+
+.icon-design {
+  width: 75px;
+  height: 75px;
+}
+
+.icon-item:hover {
+  transform: scale(1.06) rotate(0deg);
+}
+
+.view {
+  position: absolute;
+  top: 40px;
+  right: 32px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 161px;
+  height: 23px;
+  opacity: 1;
+}
+
+.view-link {
+  width: 133px;
+  height: 23px;
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.view-arrow {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.card__bottom {
+  display: flex;
+  align-items: flex-end;
+  gap: 18px;
+}
+
+.stat-group {
+  display: flex;
+  align-items: flex-start;
+  line-height: 1; 
+}
+
+.stat-main {
+  font-family: "Nohemi";
+  font-weight: 700; 
+  font-size: 150px;
+  line-height: 1; 
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.stat-plus {
+  font-family: "Nohemi";
+  font-weight: 700; 
+  font-size: 64px;
+  line-height: 120%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.text-group {
+  padding-bottom: 12px;
+}
+
+.text-group h3 {
+  margin: 0 0 10px;
+  font-family: "Nohemi";
+  font-size: 32px;
+  font-weight: 700; 
+  line-height: 100%;
+}
+
+.text-group p {
+  margin: 0;
+  width: 218px;
+  font-family: "Outfit";
+  font-size: 18px;
+  font-weight: 400; 
+  line-height: 100%;
+}
+
+.card__collapsed {
+  position: absolute;
+  inset: 0;
+  padding: 32px 0 26px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 0.25s ease;
+}
+
+.course-card.active .card__collapsed {
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 0.15s ease 0s,
+    visibility 0s linear 0.15s;
+}
+
+.vertical-wrapper {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.v-title {
+  font-family: "Outfit";
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.v-desc {
+  font-family: "Outfit";
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.v-stat {
+  font-family: "Nohemi";
+  font-size: 96px;
+  font-weight: 700; 
+  line-height: 100%;
+  transform: none;
+  margin-bottom: 8px;
+}
+
+.v-plus {
+  font-size: 42px;
+  vertical-align: top;
+}
+
+.course-card:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 1200px) {
+  .courses {
+    padding: 40px 24px;
+  }
+
+  .courses__kicker,
+  .courses__title {
+    width: auto;
+    max-width: none;
+  }
+
+  .courses__grid {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .course-card.active,
+  .course-card.collapsed {
+    width: 100%;
+  }
+
+  .card__collapsed {
+    display: none;
+  }
+
+  .course-card.collapsed .card__expanded {
+    opacity: 1;
+    visibility: visible;
+  }
+}
